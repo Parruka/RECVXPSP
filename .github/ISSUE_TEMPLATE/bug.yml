@@ -1,0 +1,35 @@
+name: Problem in the game or in the Maker
+description: Something does not work, looks wrong, sounds wrong or is slow
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: It is at the top of the Maker's window, and in the game's name on the PSP.
+      placeholder: beta 0.7
+    validations:
+      required: true
+  - type: dropdown
+    id: psp
+    attributes:
+      label: PSP
+      options: [PSP-3000, PSP-2000, PSP Go, PSP Street, Not a PSP problem (the Maker on Windows)]
+    validations:
+      required: true
+  - type: input
+    id: cfw
+    attributes:
+      label: Custom firmware and plugins
+      placeholder: ARK-4, no plugins
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Which room were you in, and what were you doing? Does it happen every time?
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Photo and log
+      description: The file log.txt from PSP\GAME\RECV, and a photo of the screen or the pictures that L saved (put those in a .zip). Drag them in here. Please don't attach the game, your disc image or your save.
