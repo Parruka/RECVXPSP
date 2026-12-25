@@ -33,7 +33,7 @@ I made this port with the help of [Claude](https://claude.com), Anthropic's AI. 
 
 ## Will it run on my PSP?
 
-You need a PSP with [ARK-4](https://github.com/PSP-Archive/ARK-4) or [ARK-5](https://github.com/PSP-Arkfive/ARK-5). I tested it on ARK-4. ARK-5 should work too.
+You need a PSP with [ARK-4](https://github.com/PSP-Archive/ARK-4), [ARK-5](https://github.com/PSP-Arkfive/ARK-5) or PRO-C2 (on firmware 6.60). I play it on ARK-4, so ARK-5 should work too. PRO-C2 was tested in an emulator: the game starts, saves, plays the movies and wakes up from sleep. If you play it on PRO-C2, tell me how it goes.
 
 | PSP | Does it work? |
 |---|---|
