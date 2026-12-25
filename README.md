@@ -13,9 +13,9 @@
 <a href="https://github.com/Parruka/RECVXPSP/issues/new/choose">Report a problem</a>
 </p>
 
-| Around 30 fps | 18 movies | 2.1 GB | 10 languages |
-|:---:|:---:|:---:|:---:|
-| in the game | all of them play | on the memory card | in the Maker |
+| Around 30 fps | 18 movies | 2.1 GB |
+|:---:|:---:|:---:|
+| in the game | all of them play | on the memory card |
 
 I made this port with the help of [Claude](https://claude.com), Anthropic's AI. The game's code was converted to run directly on the PSP, with a new graphics part written for it.
 
