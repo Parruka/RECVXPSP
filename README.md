@@ -33,12 +33,12 @@ I made this port with the help of [Claude](https://claude.com), Anthropic's AI. 
 
 ## Will it run on my PSP?
 
-You need a PSP with [ARK-4](https://github.com/PSP-Archive/ARK-4), [ARK-5](https://github.com/PSP-Arkfive/ARK-5) or PRO-C2 (on firmware 6.60). I play it on ARK-4, so ARK-5 should work too. PRO-C2 was tested in an emulator: the game starts, saves, plays the movies and wakes up from sleep. If you play it on PRO-C2, tell me how it goes.
+You need a PSP with [ARK-4](https://github.com/PSP-Archive/ARK-4), [ARK-5](https://github.com/PSP-Arkfive/ARK-5) or PRO-C (on firmware 6.60 or 6.61). I play it on ARK-4. Other players have it running on ARK-5 and on 6.61 PRO-C. On 6.60, PRO-C2 was only tested in an emulator.
 
 | PSP | Does it work? |
 |---|---|
 | PSP-3000 | **Yes**, tested |
-| PSP-2000 | It should, but nobody has tested it yet |
+| PSP-2000 | **Yes**, two players have it running |
 | PSP Go | Not tested. The game must be on a memory card, not in the internal storage |
 | PSP Street | Not tested |
 | PSP-1000 | No, it has too little memory |
@@ -86,6 +86,8 @@ That can happen, because the program is not signed.
 
 <details>
 <summary><b>The game doesn't start, or it crashes</b></summary>
+
+Keep the game in `PSP\GAME\RECV`. This version doesn't start from another folder. A newer version will change that.
 
 Turn off your plugins and try again. They take memory that the game needs. Overclocking is not needed.
 
