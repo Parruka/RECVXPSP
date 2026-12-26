@@ -38,7 +38,7 @@ You need a PSP with [ARK-4](https://github.com/PSP-Archive/ARK-4), [ARK-5](https
 | PSP | Does it work? |
 |---|---|
 | PSP-3000 | **Yes**, tested |
-| PSP-2000 | **Yes**, two players have it running |
+| PSP-2000 | **Yes** |
 | PSP Go | Not tested. The game must be on a memory card, not in the internal storage |
 | PSP Street | Not tested |
 | PSP-1000 | No, it has too little memory |
